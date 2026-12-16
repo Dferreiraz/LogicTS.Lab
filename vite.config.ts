@@ -1,87 +1,8 @@
 import { defineConfig } from 'vite'
 import type { Plugin } from 'vite'
 import type { IncomingMessage, ServerResponse } from 'node:http'
-import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import tailwindcss from '@tailwindcss/vite'
-
-/** Rota curta -> pasta real (sem `index.html`). */
-const ROTAS_CURTAS: Record<string, string> = {
-  // Fundamentos
-  '/hello-world': 'fundamentos/00-hello-world',
-  '/variaveis': 'fundamentos/01-variaveis',
-  '/tipos-primitivos': 'fundamentos/02-tipos-primitivos',
-  '/operadores-logicos': 'fundamentos/03-operadores-logicos',
-  '/tabela-verdade': 'fundamentos/04-tabela-verdade',
-  '/estruturas-condicionais': 'fundamentos/05-estruturas-condicionais',
-  '/estruturas-repeticao': 'fundamentos/06-estruturas-repeticao',
-  '/funcoes': 'fundamentos/07-funcoes',
-  '/arrays': 'fundamentos/08-arrays',
-  '/estrutura-dados': 'fundamentos/09-estrutura-dados',
-  '/manipulacao-dom': 'fundamentos/10-manipulacao-dom',
-  '/consumo-api': 'fundamentos/11-consumo-api',
-  '/armazenamento-local': 'fundamentos/12-armazenamento-local',
-  '/generics-narrowing': 'fundamentos/13-generics-narrowing',
-  '/classes-poo': 'fundamentos/14-classes-poo',
-  // Projetos
-  '/analisador': 'projetos/analisador',
-  '/batalha': 'projetos/batalha',
-  '/clima': 'projetos/clima',
-  '/inventario': 'projetos/inventario',
-  '/labirinto': 'projetos/labirinto',
-}
-
-/**
- * Serve as rotas curtas a partir do HTML real, injetando `<base href>` com o
- * diretório verdadeiro para que CSS, JS, favicon e imagens relativos continuem
- * resolvendo na URL curta. Funciona em dev e em preview.
- */
-function mpaShortRoutes(): Plugin {
-  const criarHandler = (baseDir: string, dev: boolean) =>
-    (req: IncomingMessage, res: ServerResponse, next: () => void): void => {
-      const method = req.method ?? 'GET'
-      if (method !== 'GET' && method !== 'HEAD') return next()
-
-      const accept = req.headers.accept ?? ''
-      if (!accept.includes('text/html')) return next()
-
-      const url = new URL(req.url ?? '/', 'http://localhost')
-      const pathname = url.pathname.replace(/\/+$/, '') || '/'
-      const destino = ROTAS_CURTAS[pathname]
-      if (!destino) return next()
-
-      let html: string
-      try {
-        html = readFileSync(resolve(baseDir, destino, 'index.html'), 'utf8')
-      } catch {
-        return next()
-      }
-
-      const injecao = [
-        `<base href="/${destino}/">`,
-        dev ? '<script type="module" src="/@vite/client"></script>' : '',
-      ]
-        .filter(Boolean)
-        .join('\n    ')
-
-      html = html.replace(/<head([^>]*)>/i, (match) => `${match}\n    ${injecao}`)
-
-      res.statusCode = 200
-      res.setHeader('Content-Type', 'text/html; charset=utf-8')
-      if (method === 'HEAD') return void res.end()
-      res.end(html)
-    }
-
-  return {
-    name: 'mpa-short-routes',
-    configureServer(server) {
-      server.middlewares.use(criarHandler(server.config.root, true))
-    },
-    configurePreviewServer(server) {
-      server.middlewares.use(criarHandler(resolve(server.config.build.outDir), false))
-    },
-  }
-}
 
 /**
  * Garante paridade com GitHub Pages/Vercel: URLs de diretório sem barra final
@@ -127,7 +48,7 @@ export default defineConfig({
   appType: 'mpa',
   // public/ continua na raiz do repositório.
   publicDir: resolve('public'),
-  plugins: [tailwindcss(), mpaShortRoutes(), mpaTrailingSlash()],
+  plugins: [tailwindcss(), mpaTrailingSlash()],
   build: {
     outDir: resolve('dist'),
     emptyOutDir: true,
