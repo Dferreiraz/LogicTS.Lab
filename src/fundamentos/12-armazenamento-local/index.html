@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>12 - Armazenamento Local | LogicTS.Lab</title>
+    <link rel="stylesheet" href="../../shared/styles/main.css" />
+    <link rel="icon" href="/img/armazenamento-local.svg" type="image/svg+xml" />
+</head>
+
+<body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
+    <main class="max-w-lg w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl">
+        <a href="/"
+            class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition">
+            <span>&larr;</span> Menu Principal
+        </a>
+
+        <header class="text-center">
+            <h1 class="text-3xl font-bold text-amber-400">12 - Armazenamento Local</h1>
+            <p class="text-gray-400 text-sm mt-1">Persistência no navegador com <code class="text-amber-300">localStorage</code> e <code class="text-amber-300">Generics &lt;T&gt;</code></p>
+        </header>
+
+        <form id="form-preferencias" class="space-y-4">
+            <div>
+                <label for="input-apelido" class="block text-sm font-medium text-gray-300 mb-1">Apelido Dev</label>
+                <input id="input-apelido" type="text" placeholder="Ex: Davi"
+                    class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-amber-500" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+                <div>
+                    <label for="select-foco" class="block text-sm font-medium text-gray-300 mb-1">Trilha Principal</label>
+                    <select id="select-foco"
+                        class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-amber-500">
+                        <option value="TypeScript">TypeScript</option>
+                        <option value="ReactJS">ReactJS</option>
+                        <option value="Python">Python</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="input-meta" class="block text-sm font-medium text-gray-300 mb-1">Meta Diária (min)</label>
+                    <input id="input-meta" type="number" min="15" max="480" step="15" placeholder="60"
+                        class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-amber-500" />
+                </div>
+            </div>
+
+            <div class="flex gap-2">
+                <button type="submit"
+                    class="flex-1 bg-amber-600 hover:bg-amber-500 text-white font-semibold py-2.5 px-4 rounded-lg transition cursor-pointer">
+                    Salvar no Storage
+                </button>
+                <button id="btn-resetar" type="button"
+                    class="bg-gray-700 hover:bg-gray-600 text-gray-200 font-semibold py-2.5 px-4 rounded-lg transition cursor-pointer">
+                    Resetar
+                </button>
+            </div>
+        </form>
+
+        <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 space-y-2 text-sm font-mono">
+            <p id="saida-status" class="text-amber-300 font-bold">Estado: Usando valores padrão</p>
+            <pre id="saida-json" class="text-gray-300 whitespace-pre-wrap text-xs"></pre>
+        </div>
+    </main>
+
+    <script type="module" src="./armazenamento_local.ts"></script>
+</body>
+
+</html>

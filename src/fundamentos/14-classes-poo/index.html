@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>14 - Classes &amp; POO | LogicTS.Lab</title>
+    <link rel="stylesheet" href="../../shared/styles/main.css" />
+    <link rel="icon" href="/img/classes-poo.svg" type="image/svg+xml" />
+</head>
+
+<body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
+    <main class="max-w-lg w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl">
+        <a href="/"
+            class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition">
+            <span>&larr;</span> Menu Principal
+        </a>
+
+        <header class="text-center">
+            <h1 class="text-3xl font-bold text-teal-400">14 - Classes &amp; POO</h1>
+            <p class="text-gray-400 text-sm mt-1">Encapsulamento com <code class="text-teal-300">private</code>, <code class="text-teal-300">readonly</code> e <code class="text-teal-300">implements</code></p>
+        </header>
+
+        <div class="space-y-4">
+            <div>
+                <label for="input-valor" class="block text-sm font-medium text-gray-300 mb-1">Valor da Operação (R$)</label>
+                <input id="input-valor" type="number" min="1" step="10" placeholder="Ex: 250"
+                    class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-teal-500" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+                <button id="btn-depositar" type="button"
+                    class="bg-teal-600 hover:bg-teal-500 text-white font-semibold py-2.5 px-4 rounded-lg transition cursor-pointer">
+                    Depositar
+                </button>
+                <button id="btn-sacar" type="button"
+                    class="bg-gray-700 hover:bg-gray-600 text-white font-semibold py-2.5 px-4 rounded-lg transition cursor-pointer">
+                    Sacar
+                </button>
+            </div>
+        </div>
+
+        <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 space-y-2 text-sm font-mono">
+            <p id="saida-titular" class="text-gray-400">Titular: Davi Ferreira</p>
+            <p id="saida-saldo" class="text-teal-300 font-bold text-base">Saldo Atual: R$ 1.000,00</p>
+            <p id="saida-mensagem" class="text-gray-300">Status: Conta pronta para movimentação.</p>
+            <pre id="saida-extrato" class="text-gray-400 text-xs pt-2 border-t border-gray-800 whitespace-pre-wrap">[Abertura] Saldo inicial: R$ 1.000,00</pre>
+        </div>
+    </main>
+
+    <script type="module" src="./classes_poo.ts"></script>
+</body>
+
+</html>

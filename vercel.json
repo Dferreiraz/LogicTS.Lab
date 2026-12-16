@@ -1,0 +1,166 @@
+{
+    "cleanUrls":  true,
+    "trailingSlash":  true,
+    "rewrites":  [
+                     {
+                         "source":  "/hello-world",
+                         "destination":  "/fundamentos/00-hello-world/index.html"
+                     },
+                     {
+                         "source":  "/hello-world/",
+                         "destination":  "/fundamentos/00-hello-world/index.html"
+                     },
+                     {
+                         "source":  "/variaveis",
+                         "destination":  "/fundamentos/01-variaveis/index.html"
+                     },
+                     {
+                         "source":  "/variaveis/",
+                         "destination":  "/fundamentos/01-variaveis/index.html"
+                     },
+                     {
+                         "source":  "/tipos-primitivos",
+                         "destination":  "/fundamentos/02-tipos-primitivos/index.html"
+                     },
+                     {
+                         "source":  "/tipos-primitivos/",
+                         "destination":  "/fundamentos/02-tipos-primitivos/index.html"
+                     },
+                     {
+                         "source":  "/operadores-logicos",
+                         "destination":  "/fundamentos/03-operadores-logicos/index.html"
+                     },
+                     {
+                         "source":  "/operadores-logicos/",
+                         "destination":  "/fundamentos/03-operadores-logicos/index.html"
+                     },
+                     {
+                         "source":  "/tabela-verdade",
+                         "destination":  "/fundamentos/04-tabela-verdade/index.html"
+                     },
+                     {
+                         "source":  "/tabela-verdade/",
+                         "destination":  "/fundamentos/04-tabela-verdade/index.html"
+                     },
+                     {
+                         "source":  "/estruturas-condicionais",
+                         "destination":  "/fundamentos/05-estruturas-condicionais/index.html"
+                     },
+                     {
+                         "source":  "/estruturas-condicionais/",
+                         "destination":  "/fundamentos/05-estruturas-condicionais/index.html"
+                     },
+                     {
+                         "source":  "/estruturas-repeticao",
+                         "destination":  "/fundamentos/06-estruturas-repeticao/index.html"
+                     },
+                     {
+                         "source":  "/estruturas-repeticao/",
+                         "destination":  "/fundamentos/06-estruturas-repeticao/index.html"
+                     },
+                     {
+                         "source":  "/funcoes",
+                         "destination":  "/fundamentos/07-funcoes/index.html"
+                     },
+                     {
+                         "source":  "/funcoes/",
+                         "destination":  "/fundamentos/07-funcoes/index.html"
+                     },
+                     {
+                         "source":  "/arrays",
+                         "destination":  "/fundamentos/08-arrays/index.html"
+                     },
+                     {
+                         "source":  "/arrays/",
+                         "destination":  "/fundamentos/08-arrays/index.html"
+                     },
+                     {
+                         "source":  "/estrutura-dados",
+                         "destination":  "/fundamentos/09-estrutura-dados/index.html"
+                     },
+                     {
+                         "source":  "/estrutura-dados/",
+                         "destination":  "/fundamentos/09-estrutura-dados/index.html"
+                     },
+                     {
+                         "source":  "/manipulacao-dom",
+                         "destination":  "/fundamentos/10-manipulacao-dom/index.html"
+                     },
+                     {
+                         "source":  "/manipulacao-dom/",
+                         "destination":  "/fundamentos/10-manipulacao-dom/index.html"
+                     },
+                     {
+                         "source":  "/consumo-api",
+                         "destination":  "/fundamentos/11-consumo-api/index.html"
+                     },
+                     {
+                         "source":  "/consumo-api/",
+                         "destination":  "/fundamentos/11-consumo-api/index.html"
+                     },
+                     {
+                         "source":  "/armazenamento-local",
+                         "destination":  "/fundamentos/12-armazenamento-local/index.html"
+                     },
+                     {
+                         "source":  "/armazenamento-local/",
+                         "destination":  "/fundamentos/12-armazenamento-local/index.html"
+                     },
+                     {
+                         "source":  "/generics-narrowing",
+                         "destination":  "/fundamentos/13-generics-narrowing/index.html"
+                     },
+                     {
+                         "source":  "/generics-narrowing/",
+                         "destination":  "/fundamentos/13-generics-narrowing/index.html"
+                     },
+                     {
+                         "source":  "/classes-poo",
+                         "destination":  "/fundamentos/14-classes-poo/index.html"
+                     },
+                     {
+                         "source":  "/classes-poo/",
+                         "destination":  "/fundamentos/14-classes-poo/index.html"
+                     },
+                     {
+                         "source":  "/analisador",
+                         "destination":  "/projetos/analisador/index.html"
+                     },
+                     {
+                         "source":  "/analisador/",
+                         "destination":  "/projetos/analisador/index.html"
+                     },
+                     {
+                         "source":  "/batalha",
+                         "destination":  "/projetos/batalha/index.html"
+                     },
+                     {
+                         "source":  "/batalha/",
+                         "destination":  "/projetos/batalha/index.html"
+                     },
+                     {
+                         "source":  "/clima",
+                         "destination":  "/projetos/clima/index.html"
+                     },
+                     {
+                         "source":  "/clima/",
+                         "destination":  "/projetos/clima/index.html"
+                     },
+                     {
+                         "source":  "/inventario",
+                         "destination":  "/projetos/inventario/index.html"
+                     },
+                     {
+                         "source":  "/inventario/",
+                         "destination":  "/projetos/inventario/index.html"
+                     },
+                     {
+                         "source":  "/labirinto",
+                         "destination":  "/projetos/labirinto/index.html"
+                     },
+                     {
+                         "source":  "/labirinto/",
+                         "destination":  "/projetos/labirinto/index.html"
+                     }
+                 ]
+}

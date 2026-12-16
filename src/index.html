@@ -7,7 +7,7 @@
     <title>LogicTS.Lab - Menu Principal</title>
     <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="icon" href="/img/TSlogo.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="/src/shared/styles/main.css" />
+    <link rel="stylesheet" href="./shared/styles/main.css" />
 </head>
 
 <body class="bg-gray-900 text-white min-h-screen flex items-center justify-center p-6">
@@ -27,7 +27,7 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 <!-- Card do Hello World -->
-                <a href="./src/fundamentos/00-hello-world/index.html"
+                <a href="/hello-world"
                     class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-cyan-500 group">
                     <div class="text-cyan-400 mb-4">
                         <i data-lucide="terminal" class="w-10 h-10"></i>
@@ -37,7 +37,7 @@
                 </a>
 
                 <!-- Card de Variáveis -->
-                <a href="./src/fundamentos/01-variaveis/index.html"
+                <a href="/variaveis"
                     class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-blue-500 group">
                     <div class="text-blue-400 mb-4">
                         <i data-lucide="box" class="w-10 h-10"></i>
@@ -48,7 +48,7 @@
                 </a>
 
                 <!-- Card de Tipos Primitivos -->
-                <a href="./src/fundamentos/02-tipos-primitivos/index.html"
+                <a href="/tipos-primitivos"
                     class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-emerald-500 group">
                     <div class="text-emerald-400 mb-4">
                         <i data-lucide="shapes" class="w-10 h-10"></i>
@@ -59,7 +59,7 @@
                 </a>
 
                 <!-- Card de Operadores Lógicos -->
-                <a href="./src/fundamentos/03-operadores-logicos/index.html"
+                <a href="/operadores-logicos"
                     class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-purple-500 group">
                     <div class="text-purple-400 mb-4">
                         <i data-lucide="git-branch" class="w-10 h-10"></i>
@@ -71,7 +71,7 @@
                 </a>
 
                 <!-- Card de Tabela Verdade AND -->
-                <a href="./src/fundamentos/04-tabela-verdade/index.html"
+                <a href="/tabela-verdade"
                     class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-blue-500 group">
                     <div class="text-blue-400 mb-4">
                         <i data-lucide="table-2" class="w-10 h-10"></i>
@@ -82,7 +82,7 @@
                 </a>
 
                 <!-- Card de Estruturas Condicionais -->
-                <a href="./src/fundamentos/06-estruturas-condicionais/index.html"
+                <a href="/estruturas-condicionais"
                     class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-amber-500 group">
                     <div class="text-amber-400 mb-4">
                         <i data-lucide="split" class="w-10 h-10"></i>
@@ -92,7 +92,7 @@
                 </a>
 
                 <!-- Card de Estruturas de Repetição -->
-                <a href="./src/fundamentos/07-estruturas-repeticao/index.html"
+                <a href="/estruturas-repeticao"
                     class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-cyan-500 group">
                     <div class="text-cyan-400 mb-4">
                         <i data-lucide="repeat" class="w-10 h-10"></i>
@@ -102,13 +102,83 @@
                 </a>
 
                 <!-- Card de Funções -->
-                <a href="./src/fundamentos/07-funcoes/index.html"
+                <a href="/funcoes"
                     class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-pink-500 group">
                     <div class="text-pink-400 mb-4">
                         <i data-lucide="function-square" class="w-10 h-10"></i>
                     </div>
                     <h3 class="text-xl font-bold mb-2 group-hover:text-pink-400 transition-colors">07 - Funções</h3>
                     <p class="text-gray-400 text-sm">Parâmetros tipados, retorno explícito, valores padrão e funções void.</p>
+                </a>
+
+                <!-- Card de Arrays -->
+                <a href="/arrays"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-violet-500 group">
+                    <div class="text-violet-400 mb-4">
+                        <i data-lucide="list-ordered" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-violet-400 transition-colors">08 - Arrays</h3>
+                    <p class="text-gray-400 text-sm">Listas tipadas, filter, map, reduce e acesso seguro a índices.</p>
+                </a>
+
+                <!-- Card de Estrutura de Dados -->
+                <a href="/estrutura-dados"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-emerald-500 group">
+                    <div class="text-emerald-400 mb-4">
+                        <i data-lucide="database" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">09 - Estrutura de Dados</h3>
+                    <p class="text-gray-400 text-sm">Interfaces, readonly, objetos tipados e Utility Types (Omit e Partial).</p>
+                </a>
+
+                <!-- Card de Manipulação de DOM -->
+                <a href="/manipulacao-dom"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-indigo-500 group">
+                    <div class="text-indigo-400 mb-4">
+                        <i data-lucide="layers" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-indigo-400 transition-colors">10 - Manipulação de DOM</h3>
+                    <p class="text-gray-400 text-sm">Criação dinâmica de elementos, eventos tipados e Event Delegation.</p>
+                </a>
+
+                <!-- Card de Consumo de API -->
+                <a href="/consumo-api"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-sky-500 group">
+                    <div class="text-sky-400 mb-4">
+                        <i data-lucide="cloud-cog" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-sky-400 transition-colors">11 - Consumo de API</h3>
+                    <p class="text-gray-400 text-sm">Fetch assíncrono, Promise tipada e tratamento de erros com Open-Meteo.</p>
+                </a>
+
+                <!-- Card de Armazenamento Local -->
+                <a href="/armazenamento-local"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-amber-500 group">
+                    <div class="text-amber-400 mb-4">
+                        <i data-lucide="hard-drive" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-amber-400 transition-colors">12 - Armazenamento Local</h3>
+                    <p class="text-gray-400 text-sm">Persistência com localStorage, JSON tipado e funções Generics (&lt;T&gt;).</p>
+                </a>
+
+                <!-- Card de Generics e Narrowing -->
+                <a href="/generics-narrowing"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-rose-500 group">
+                    <div class="text-rose-400 mb-4">
+                        <i data-lucide="shield-check" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-rose-400 transition-colors">13 - Generics &amp; Narrowing</h3>
+                    <p class="text-gray-400 text-sm">Discriminated Unions, Type Guards e tipos genéricos reutilizáveis.</p>
+                </a>
+
+                <!-- Card de Classes e POO -->
+                <a href="/classes-poo"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-teal-500 group">
+                    <div class="text-teal-400 mb-4">
+                        <i data-lucide="boxes" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-teal-400 transition-colors">14 - Classes &amp; POO</h3>
+                    <p class="text-gray-400 text-sm">Encapsulamento com private, readonly, getters e implements.</p>
                 </a>
             </div>
         </section>
@@ -122,7 +192,7 @@
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 <!-- Card do Inventário -->
-                <a href="./src/projetos/inventario/index.html"
+                <a href="/inventario"
                     class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-blue-500 group">
                     <div class="text-blue-400 mb-4">
                         <i data-lucide="backpack" class="w-10 h-10"></i>
@@ -133,7 +203,7 @@
                 </a>
 
                 <!-- Card do Analisador -->
-                <a href="./src/projetos/analisador/index.html"
+                <a href="/analisador"
                     class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-purple-500 group">
                     <div class="text-purple-400 mb-4">
                         <i data-lucide="bar-chart-3" class="w-10 h-10"></i>
@@ -144,7 +214,7 @@
                 </a>
 
                 <!-- Card da Batalha -->
-                <a href="./src/projetos/batalha/index.html"
+                <a href="/batalha"
                     class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-red-500 group">
                     <div class="text-red-400 mb-4">
                         <i data-lucide="swords" class="w-10 h-10"></i>
@@ -155,7 +225,7 @@
                 </a>
 
                 <!-- Card do Labirinto -->
-                <a href="./src/projetos/labirinto/index.html"
+                <a href="/labirinto"
                     class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-emerald-500 group">
                     <div class="text-emerald-400 mb-4">
                         <i data-lucide="map" class="w-10 h-10"></i>
@@ -167,7 +237,7 @@
                 </a>
 
                 <!-- Card do Clima -->
-                <a href="./src/projetos/clima/index.html"
+                <a href="/clima"
                     class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-sky-500 group">
                     <div class="text-sky-400 mb-4">
                         <i data-lucide="cloud-sun" class="w-10 h-10"></i>

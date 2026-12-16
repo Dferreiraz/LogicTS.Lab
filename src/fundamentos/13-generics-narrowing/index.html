@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>13 - Generics &amp; Narrowing | LogicTS.Lab</title>
+    <link rel="stylesheet" href="../../shared/styles/main.css" />
+    <link rel="icon" href="/img/generics-narrowing.svg" type="image/svg+xml" />
+</head>
+
+<body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
+    <main class="max-w-lg w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl">
+        <a href="/"
+            class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition">
+            <span>&larr;</span> Menu Principal
+        </a>
+
+        <header class="text-center">
+            <h1 class="text-3xl font-bold text-rose-400">13 - Generics &amp; Narrowing</h1>
+            <p class="text-gray-400 text-sm mt-1">Estreitamento com <code class="text-rose-300">Discriminated Unions</code> e <code class="text-rose-300">Resultado&lt;T&gt;</code></p>
+        </header>
+
+        <form id="form-validador" class="space-y-4">
+            <div class="grid grid-cols-3 gap-3">
+                <div>
+                    <label for="select-modo" class="block text-sm font-medium text-gray-300 mb-1">Modo</label>
+                    <select id="select-modo"
+                        class="w-full bg-gray-900 border border-gray-700 rounded-lg px-3 py-2.5 text-white focus:outline-none focus:border-rose-500">
+                        <option value="numero">Número</option>
+                        <option value="texto">Texto</option>
+                    </select>
+                </div>
+
+                <div class="col-span-2">
+                    <label for="input-valor" class="block text-sm font-medium text-gray-300 mb-1">Valor de Entrada</label>
+                    <input id="input-valor" type="text" placeholder="Ex: 42 ou TypeScript"
+                        class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-rose-500" />
+                </div>
+            </div>
+
+            <button type="submit"
+                class="w-full bg-rose-600 hover:bg-rose-500 text-white font-semibold py-2.5 px-4 rounded-lg transition cursor-pointer">
+                Processar &amp; Registrar
+            </button>
+        </form>
+
+        <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 space-y-2 text-sm font-mono">
+            <p id="saida-resultado" class="text-rose-300 font-bold">Status: Aguardando entrada...</p>
+            <p id="saida-historico" class="text-gray-400">Histórico Genérico: [ vazio ]</p>
+        </div>
+    </main>
+
+    <script type="module" src="./generics_narrowing.ts"></script>
+</body>
+
+</html>
