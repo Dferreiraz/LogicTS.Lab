@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>00 - Hello World | LogicTS.Lab</title>
+    <link rel="stylesheet" href="../../shared/styles/main.css" />
+    <link rel="icon" href="/img/hello-world.svg" type="image/svg+xml" />
+</head>
+
+<body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
+    <main class="max-w-xl w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl">
+        <!-- Botão de voltar ao Menu Principal -->
+        <a href="../../../index.html"
+            class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition">
+            <span>&larr;</span> Menu Principal
+        </a>
+
+        <!-- Título fixo do módulo -->
+        <header class="text-center">
+            <h1 class="text-3xl font-bold text-cyan-400">00 - Hello World</h1>
+        </header>
+
+        <!-- Botão de ação -->
+        <button id="btn-saudar"
+            class="w-full py-3 bg-cyan-500 hover:bg-cyan-400 text-gray-950 font-bold rounded-lg transition cursor-pointer">
+            Executar Saudação
+        </button>
+
+        <!-- Área de saída manipulada pelo TypeScript -->
+        <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 space-y-1 min-h-20">
+            <p id="resultado" class="text-lg font-semibold text-white">Aguardando clique...</p>
+            <p id="subtitulo" class="text-sm text-gray-400"></p>
+        </div>
+    </main>
+
+    <script type="module" src="./hello_world.ts"></script>
+</body>
+
+</html>

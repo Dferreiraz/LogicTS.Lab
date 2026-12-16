@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>05 - Estruturas Condicionais | LogicTS.Lab</title>
+    <link rel="stylesheet" href="../../shared/styles/main.css" />
+    <link rel="icon" href="/img/estruturas-condicionais.svg" type="image/svg+xml" />
+</head>
+
+<body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
+    <main class="max-w-lg w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl">
+        <a href="../../../index.html"
+            class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition">
+            <span>&larr;</span> Menu Principal
+        </a>
+
+        <header class="text-center">
+            <h1 class="text-3xl font-bold text-amber-400">05 - Estruturas Condicionais</h1>
+            <p class="text-gray-400 text-sm mt-1">Fluxos com <code class="text-amber-300">if / else</code> e <code class="text-amber-300">switch</code></p>
+        </header>
+
+        <div class="space-y-4">
+            <div>
+                <label for="input-xp" class="block text-sm font-medium text-gray-300 mb-1">Pontuação (XP)</label>
+                <input id="input-xp" type="number" value="450" min="0"
+                    class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-amber-500" />
+            </div>
+
+            <div>
+                <label for="select-perfil" class="block text-sm font-medium text-gray-300 mb-1">Perfil de Acesso</label>
+                <select id="select-perfil"
+                    class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-amber-500">
+                    <option value="visitante">Visitante</option>
+                    <option value="editor">Editor</option>
+                    <option value="admin">Admin</option>
+                </select>
+            </div>
+
+            <button id="btn-avaliar"
+                class="w-full bg-amber-600 hover:bg-amber-500 text-white font-semibold py-2.5 px-4 rounded-lg transition cursor-pointer">
+                Avaliar Condições
+            </button>
+        </div>
+
+        <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 space-y-2 text-sm">
+            <p id="saida-patente" class="text-gray-300">Patente (if/else): —</p>
+            <p id="saida-permissao" class="text-gray-300">Permissão (switch): —</p>
+        </div>
+    </main>
+
+    <script type="module" src="./estruturas_condicionais.ts"></script>
+</body>
+
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>06 - Estruturas de Repetição | LogicTS.Lab</title>
+    <link rel="stylesheet" href="../../shared/styles/main.css" />
+    <link rel="icon" href="/img/estruturas-repeticao.svg" type="image/svg+xml" />
+</head>
+
+<body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
+    <main class="max-w-lg w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl">
+        <a href="../../../index.html"
+            class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition">
+            <span>&larr;</span> Menu Principal
+        </a>
+
+        <header class="text-center">
+            <h1 class="text-3xl font-bold text-cyan-400">06 - Estruturas de Repetição</h1>
+            <p class="text-gray-400 text-sm mt-1">Laços <code class="text-cyan-300">for</code>, <code class="text-cyan-300">while</code> e <code class="text-cyan-300">for...of</code></p>
+        </header>
+
+        <div class="space-y-4">
+            <div>
+                <label for="input-numero" class="block text-sm font-medium text-gray-300 mb-1">Número Base (1 a 20)</label>
+                <input id="input-numero" type="number" value="7" min="1" max="20"
+                    class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-cyan-500" />
+            </div>
+
+            <button id="btn-executar"
+                class="w-full bg-cyan-600 hover:bg-cyan-500 text-white font-semibold py-2.5 px-4 rounded-lg transition cursor-pointer">
+                Executar Laços
+            </button>
+        </div>
+
+        <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 space-y-3 text-sm">
+            <div>
+                <p class="text-xs uppercase tracking-wider text-cyan-400 font-semibold mb-1">1. Tabuada (for)</p>
+                <pre id="saida-for" class="font-mono text-gray-300 whitespace-pre-wrap">—</pre>
+            </div>
+
+            <div class="border-t border-gray-800 pt-3">
+                <p class="text-xs uppercase tracking-wider text-cyan-400 font-semibold mb-1">2. Contagem até Zero (while)</p>
+                <p id="saida-while" class="font-mono text-gray-300">—</p>
+            </div>
+
+            <div class="border-t border-gray-800 pt-3">
+                <p class="text-xs uppercase tracking-wider text-cyan-400 font-semibold mb-1">3. Lista de Etapas (for...of)</p>
+                <p id="saida-for-of" class="font-mono text-gray-300">—</p>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="./estruturas_repeticao.ts"></script>
+</body>
+
+</html>
