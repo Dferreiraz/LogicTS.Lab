@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>02 - Tipos Primitivos | LogicTS.Lab</title>
+    <link rel="stylesheet" href="../../shared/styles/main.css" />
+    <link rel="icon" href="/img/tipos-primitivos.svg" type="image/svg+xml" />
+</head>
+
+<body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
+    <main class="max-w-xl w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl">
+        <a href="/"
+            class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition">
+            <span>&larr;</span> Menu Principal
+        </a>
+
+        <header class="text-center">
+            <h1 class="text-3xl font-bold text-emerald-400">02 - Tipos Primitivos</h1>
+            <p class="text-gray-400 text-sm mt-1">string, number e boolean na prática</p>
+        </header>
+
+        <div class="space-y-4">
+            <input id="input-produto" type="text" placeholder="Nome do produto (string)"
+                class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white focus:outline-none focus:border-emerald-500" />
+
+            <input id="input-preco" type="number" step="0.01" placeholder="Preço em R$ (number)"
+                class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-lg text-white focus:outline-none focus:border-emerald-500" />
+
+            <label class="flex items-center gap-3 bg-gray-900 border border-gray-700 rounded-lg p-3 cursor-pointer">
+                <input id="input-estoque" type="checkbox" class="w-5 h-5 accent-emerald-500" />
+                <span class="text-sm text-gray-300">Disponível em estoque (boolean)</span>
+            </label>
+
+            <button id="btn-validar"
+                class="w-full py-3 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-lg transition cursor-pointer">
+                Validar Tipos
+            </button>
+        </div>
+
+        <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 space-y-2 min-h-24">
+            <p id="saida-resumo" class="text-base font-semibold text-white">Preencha os dados do produto...</p>
+            <p id="saida-tipos" class="text-xs font-mono text-emerald-400"></p>
+        </div>
+    </main>
+
+    <script type="module" src="./tipos_primitivos.ts"></script>
+</body>
+
+</html>

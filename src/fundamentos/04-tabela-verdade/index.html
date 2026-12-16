@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>04 - Tabela Verdade | LogicTS.Lab</title>
+    <link rel="stylesheet" href="../../shared/styles/main.css" />
+    <link rel="icon" href="/img/tabela-verdade.svg" type="image/svg+xml" />
+</head>
+
+<body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
+    <main class="max-w-xl w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl">
+        <a href="/"
+            class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition">
+            <span>&larr;</span> Menu Principal
+        </a>
+
+        <header class="text-center">
+            <h1 class="text-3xl font-bold text-blue-400">04 - Tabela Verdade</h1>
+            <p class="text-gray-400 text-sm mt-1">Simulador dinâmico para os operadores <code class="text-blue-300">&&</code> e <code class="text-blue-300">||</code></p>
+        </header>
+
+        <!-- Seletor de Operador -->
+        <div>
+            <label for="select-operador" class="block text-sm font-medium text-gray-300 mb-1">Porta Lógica</label>
+            <select id="select-operador"
+                class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-blue-500">
+                <option value="AND">AND (&&) — Exige ambos verdadeiros</option>
+                <option value="OR">OR (||) — Basta um verdadeiro</option>
+            </select>
+        </div>
+
+        <!-- Controles A e B -->
+        <div class="grid grid-cols-2 gap-4">
+            <label class="flex items-center justify-between bg-gray-900 border border-gray-700 rounded-lg p-4 cursor-pointer">
+                <span class="font-semibold text-gray-200">Entrada A</span>
+                <input id="input-a" type="checkbox" class="w-5 h-5 accent-blue-500" />
+            </label>
+
+            <label class="flex items-center justify-between bg-gray-900 border border-gray-700 rounded-lg p-4 cursor-pointer">
+                <span class="font-semibold text-gray-200">Entrada B</span>
+                <input id="input-b" type="checkbox" class="w-5 h-5 accent-blue-500" />
+            </label>
+        </div>
+
+        <!-- Resultado Atual -->
+        <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 text-center space-y-1">
+            <p id="saida-expressao" class="text-sm font-mono text-gray-400">false && false</p>
+            <p id="saida-resultado" class="text-2xl font-bold text-red-400">false</p>
+        </div>
+
+        <!-- Tabela Verdade Dinâmica -->
+        <div class="overflow-hidden border border-gray-700 rounded-lg">
+            <table class="w-full text-center text-sm">
+                <thead class="bg-gray-900 text-gray-300">
+                    <tr>
+                        <th class="py-3">A</th>
+                        <th class="py-3">B</th>
+                        <th id="cabecalho-operador" class="py-3">A && B</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-gray-700 font-mono">
+                    <tr id="linha-tt">
+                        <td class="py-2.5 text-blue-400">true</td>
+                        <td class="py-2.5 text-blue-400">true</td>
+                        <td id="res-tt" class="py-2.5 font-bold text-blue-400">true</td>
+                    </tr>
+                    <tr id="linha-tf">
+                        <td class="py-2.5 text-blue-400">true</td>
+                        <td class="py-2.5 text-gray-500">false</td>
+                        <td id="res-tf" class="py-2.5 font-bold text-red-400">false</td>
+                    </tr>
+                    <tr id="linha-ft">
+                        <td class="py-2.5 text-gray-500">false</td>
+                        <td class="py-2.5 text-blue-400">true</td>
+                        <td id="res-ft" class="py-2.5 font-bold text-red-400">false</td>
+                    </tr>
+                    <tr id="linha-ff" class="bg-gray-700/60">
+                        <td class="py-2.5 text-gray-500">false</td>
+                        <td class="py-2.5 text-gray-500">false</td>
+                        <td id="res-ff" class="py-2.5 font-bold text-red-400">false</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <script type="module" src="./tabela_verdade.ts"></script>
+</body>
+
+</html>

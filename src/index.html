@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LogicTS.Lab - Menu Principal</title>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="icon" href="/img/TSlogo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./shared/styles/main.css" />
+</head>
+
+<body class="bg-gray-900 text-white min-h-screen flex items-center justify-center p-6">
+
+    <div class="max-w-4xl w-full space-y-12">
+        <header class="text-center">
+            <h1 class="text-5xl font-bold text-blue-400 mb-2">LogicTS.Lab</h1>
+            <p class="text-gray-400 text-lg">Laboratório de Lógica e TypeScript do Davi</p>
+        </header>
+
+        <!-- Seção: Fundamentos -->
+        <section>
+            <div class="flex items-center gap-3 mb-6 border-b border-gray-800 pb-3">
+                <i data-lucide="book-open" class="w-6 h-6 text-cyan-400"></i>
+                <h2 class="text-2xl font-bold text-gray-100">Fundamentos</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card do Hello World -->
+                <a href="/hello-world"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-cyan-500 group">
+                    <div class="text-cyan-400 mb-4">
+                        <i data-lucide="terminal" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-cyan-400 transition-colors">00 - Hello World</h3>
+                    <p class="text-gray-400 text-sm">Primeiros passos com TypeScript, tipagem do DOM e console.</p>
+                </a>
+
+                <!-- Card de Variáveis -->
+                <a href="/variaveis"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-blue-500 group">
+                    <div class="text-blue-400 mb-4">
+                        <i data-lucide="box" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition-colors">01 - Variáveis</h3>
+                    <p class="text-gray-400 text-sm">Inferência de tipo, anotação explícita, const literal e Union
+                        Types.</p>
+                </a>
+
+                <!-- Card de Tipos Primitivos -->
+                <a href="/tipos-primitivos"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-emerald-500 group">
+                    <div class="text-emerald-400 mb-4">
+                        <i data-lucide="shapes" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">02 - Tipos
+                        Primitivos</h3>
+                    <p class="text-gray-400 text-sm">Prática estrita com string, number e boolean no DOM.</p>
+                </a>
+
+                <!-- Card de Operadores Lógicos -->
+                <a href="/operadores-logicos"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-purple-500 group">
+                    <div class="text-purple-400 mb-4">
+                        <i data-lucide="git-branch" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-purple-400 transition-colors">03 - Operadores
+                        Lógicos</h3>
+                    <p class="text-gray-400 text-sm">Combinação de condições booleanas com AND (&&), OR (||) e NOT (!).
+                    </p>
+                </a>
+
+                <!-- Card de Tabela Verdade AND -->
+                <a href="/tabela-verdade"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-blue-500 group">
+                    <div class="text-blue-400 mb-4">
+                        <i data-lucide="table-2" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition-colors">04 - Tabela Verdade</h3>
+                    <p class="text-gray-400 text-sm">Simulador interativo das 4 combinações booleanas do operador &&.
+                    </p>
+                </a>
+
+                <!-- Card de Estruturas Condicionais -->
+                <a href="/estruturas-condicionais"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-amber-500 group">
+                    <div class="text-amber-400 mb-4">
+                        <i data-lucide="split" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-amber-400 transition-colors">05 - Estruturas Condicionais</h3>
+                    <p class="text-gray-400 text-sm">Decisões com if/else, switch tipado e Type Narrowing.</p>
+                </a>
+
+                <!-- Card de Estruturas de Repetição -->
+                <a href="/estruturas-repeticao"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-cyan-500 group">
+                    <div class="text-cyan-400 mb-4">
+                        <i data-lucide="repeat" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-cyan-400 transition-colors">06 - Estruturas de Repetição</h3>
+                    <p class="text-gray-400 text-sm">Laços for, while e for...of tipados na prática.</p>
+                </a>
+
+                <!-- Card de Funções -->
+                <a href="/funcoes"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-pink-500 group">
+                    <div class="text-pink-400 mb-4">
+                        <i data-lucide="function-square" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-pink-400 transition-colors">07 - Funções</h3>
+                    <p class="text-gray-400 text-sm">Parâmetros tipados, retorno explícito, valores padrão e funções void.</p>
+                </a>
+
+                <!-- Card de Arrays -->
+                <a href="/arrays"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-violet-500 group">
+                    <div class="text-violet-400 mb-4">
+                        <i data-lucide="list-ordered" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-violet-400 transition-colors">08 - Arrays</h3>
+                    <p class="text-gray-400 text-sm">Listas tipadas, filter, map, reduce e acesso seguro a índices.</p>
+                </a>
+
+                <!-- Card de Estrutura de Dados -->
+                <a href="/estrutura-dados"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-emerald-500 group">
+                    <div class="text-emerald-400 mb-4">
+                        <i data-lucide="database" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">09 - Estrutura de Dados</h3>
+                    <p class="text-gray-400 text-sm">Interfaces, readonly, objetos tipados e Utility Types (Omit e Partial).</p>
+                </a>
+
+                <!-- Card de Manipulação de DOM -->
+                <a href="/manipulacao-dom"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-indigo-500 group">
+                    <div class="text-indigo-400 mb-4">
+                        <i data-lucide="layers" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-indigo-400 transition-colors">10 - Manipulação de DOM</h3>
+                    <p class="text-gray-400 text-sm">Criação dinâmica de elementos, eventos tipados e Event Delegation.</p>
+                </a>
+
+                <!-- Card de Consumo de API -->
+                <a href="/consumo-api"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-sky-500 group">
+                    <div class="text-sky-400 mb-4">
+                        <i data-lucide="cloud-cog" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-sky-400 transition-colors">11 - Consumo de API</h3>
+                    <p class="text-gray-400 text-sm">Fetch assíncrono, Promise tipada e tratamento de erros com Open-Meteo.</p>
+                </a>
+
+                <!-- Card de Armazenamento Local -->
+                <a href="/armazenamento-local"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-amber-500 group">
+                    <div class="text-amber-400 mb-4">
+                        <i data-lucide="hard-drive" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-amber-400 transition-colors">12 - Armazenamento Local</h3>
+                    <p class="text-gray-400 text-sm">Persistência com localStorage, JSON tipado e funções Generics (&lt;T&gt;).</p>
+                </a>
+
+                <!-- Card de Generics e Narrowing -->
+                <a href="/generics-narrowing"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-rose-500 group">
+                    <div class="text-rose-400 mb-4">
+                        <i data-lucide="shield-check" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-rose-400 transition-colors">13 - Generics &amp; Narrowing</h3>
+                    <p class="text-gray-400 text-sm">Discriminated Unions, Type Guards e tipos genéricos reutilizáveis.</p>
+                </a>
+
+                <!-- Card de Classes e POO -->
+                <a href="/classes-poo"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-teal-500 group">
+                    <div class="text-teal-400 mb-4">
+                        <i data-lucide="boxes" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-teal-400 transition-colors">14 - Classes &amp; POO</h3>
+                    <p class="text-gray-400 text-sm">Encapsulamento com private, readonly, getters e implements.</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- Seção: Projetos Práticos -->
+        <section>
+            <div class="flex items-center gap-3 mb-6 border-b border-gray-800 pb-3">
+                <i data-lucide="folder-git-2" class="w-6 h-6 text-blue-400"></i>
+                <h2 class="text-2xl font-bold text-gray-100">Projetos Práticos</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card do Inventário -->
+                <a href="/inventario"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-blue-500 group">
+                    <div class="text-blue-400 mb-4">
+                        <i data-lucide="backpack" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-blue-400 transition-colors">Organizador de
+                        Inventário</h3>
+                    <p class="text-gray-400 text-sm">Manipulação de Arrays, Interfaces e Tipagem Estática.</p>
+                </a>
+
+                <!-- Card do Analisador -->
+                <a href="/analisador"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-purple-500 group">
+                    <div class="text-purple-400 mb-4">
+                        <i data-lucide="bar-chart-3" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-purple-400 transition-colors">Analisador de Texto
+                    </h3>
+                    <p class="text-gray-400 text-sm">Maps, Algoritmos de Ordenação e Processamento de Strings.</p>
+                </a>
+
+                <!-- Card da Batalha -->
+                <a href="/batalha"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-red-500 group">
+                    <div class="text-red-400 mb-4">
+                        <i data-lucide="swords" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-red-400 transition-colors">Simulador de Batalha
+                    </h3>
+                    <p class="text-gray-400 text-sm">Classes, Herança, Encapsulamento e Lógica de Turnos.</p>
+                </a>
+
+                <!-- Card do Labirinto -->
+                <a href="/labirinto"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-emerald-500 group">
+                    <div class="text-emerald-400 mb-4">
+                        <i data-lucide="map" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-emerald-400 transition-colors">Gerador de
+                        Labirinto
+                    </h3>
+                    <p class="text-gray-400 text-sm">Matrizes 2D, Algoritmos Procedurais e CSS Grid Dinâmico.</p>
+                </a>
+
+                <!-- Card do Clima -->
+                <a href="/clima"
+                    class="block bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition border border-gray-700 hover:border-sky-500 group">
+                    <div class="text-sky-400 mb-4">
+                        <i data-lucide="cloud-sun" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 group-hover:text-sky-400 transition-colors">Simulador de Clima
+                    </h3>
+                    <p class="text-gray-400 text-sm">SVG Dinâmico, Normalização de Dados e Agregação Estatística.</p>
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

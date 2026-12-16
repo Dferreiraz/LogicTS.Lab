@@ -4,17 +4,23 @@
   "description": "Laboratório de Lógica e TypeScript com atividades práticas de manipulação de dados, interfaces e algoritmos.",
   "type": "module",
   "scripts": {
-    "build": "tsc",
-    "dev": "tsc --watch",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
   },
-  "keywords": ["typescript", "logic", "frontend-lab"],
+  "keywords": [
+    "typescript",
+    "logic",
+    "frontend-lab"
+  ],
   "author": "Dferreira",
   "license": "ISC",
   "devDependencies": {
-    "typescript": "^7.0.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
     "tailwindcss": "^4.3.3",
-    "postcss": "^8.5.32",
-    "autoprefixer": "^10.6.2"
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
   }
 }
