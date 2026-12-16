@@ -77,6 +77,7 @@ export default defineConfig({
         clima: resolve('src/projetos/clima/index.html'),
         inventario: resolve('src/projetos/inventario/index.html'),
         labirinto: resolve('src/projetos/labirinto/index.html'),
+        pedidos: resolve('src/projetos/pedidos/index.html'),
       },
     },
   },
