@@ -55,9 +55,9 @@ Calculadora de desconto que exercita funções pequenas, com responsabilidade ú
 Usa `getById` de `src/shared/dom.ts`; `qs` e `createEl` não são utilizados.
 
 ```ts
-import { getById } from "../../shared/dom"
+import { getById } from '../../shared/dom';
 
-const btnCalcular = getById<HTMLButtonElement>("btn-calcular")
+const btnCalcular = getById<HTMLButtonElement>('btn-calcular');
 ```
 
 ## 🚀 Como executar o projeto
@@ -81,12 +81,14 @@ npm run dev
 ## 🧠 Conceitos praticados
 
 ### TypeScript e DOM
+
 - Arrow functions com tipos de parâmetro e retorno.
 - Parâmetro opcional com valor padrão.
 - Tipo `number | undefined` e operador `??`.
 - Função `void` para efeitos no DOM.
 
 ### Desenvolvimento Front-End
+
 - Validação de valor e percentual.
 - Formatação monetária com `toLocaleString`.
 - Feedback de erro em elementos de saída.

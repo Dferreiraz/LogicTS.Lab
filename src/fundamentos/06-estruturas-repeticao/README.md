@@ -54,9 +54,9 @@ Recebe um número e usa três laços diferentes para montar uma tabuada, uma con
 Usa `getById` de `src/shared/dom.ts`; `qs` e `createEl` não são utilizados.
 
 ```ts
-import { getById } from "../../shared/dom"
+import { getById } from '../../shared/dom';
 
-const saidaFor = getById<HTMLPreElement>("saida-for")
+const saidaFor = getById<HTMLPreElement>('saida-for');
 ```
 
 ## 🚀 Como executar o projeto
@@ -80,11 +80,13 @@ npm run dev
 ## 🧠 Conceitos praticados
 
 ### TypeScript e DOM
+
 - `string[]` e `number[]` tipados.
 - `for (const etapa of etapas)` com inferência.
 - `Number()` e guarda de intervalo.
 
 ### Desenvolvimento Front-End
+
 - Três áreas de saída independentes.
 - Renderização textual em `<pre>` e `<p>`.
 - Atualização após ação do usuário.

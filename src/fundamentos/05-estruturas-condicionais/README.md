@@ -53,9 +53,9 @@ Calcula uma "patente" a partir de XP com `if/else` encadeado e uma permissão a 
 Usa `getById` de `src/shared/dom.ts`; `qs` e `createEl` não são utilizados.
 
 ```ts
-import { getById } from "../../shared/dom"
+import { getById } from '../../shared/dom';
 
-const selectPerfil = getById<HTMLSelectElement>("select-perfil")
+const selectPerfil = getById<HTMLSelectElement>('select-perfil');
 ```
 
 ## 🚀 Como executar o projeto
@@ -79,12 +79,14 @@ npm run dev
 ## 🧠 Conceitos praticados
 
 ### TypeScript e DOM
+
 - `type Perfil = "vistante" | "editor" | "admin"`.
 - `switch` com cases exaustivos.
 - `as Perfil` para ler o select.
 - Variáveis declaradas antes do ramo (`let patente: string`).
 
 ### Desenvolvimento Front-End
+
 - Formulário de avaliação.
 - Dois blocos de saída independentes.
 - Uso de `Number()` e `Number.isNaN`.

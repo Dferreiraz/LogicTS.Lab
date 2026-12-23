@@ -54,9 +54,9 @@ Primeiro módulo da trilha de fundamentos. Ele conecta um botão a um parágrafo
 Este módulo usa apenas `getById` de `src/shared/dom.ts`. Os helpers `qs` e `createEl` não são utilizados aqui.
 
 ```ts
-import { getById } from "../../shared/dom"
+import { getById } from '../../shared/dom';
 
-const botao = getById<HTMLButtonElement>("btn-saudar")
+const botao = getById<HTMLButtonElement>('btn-saudar');
 ```
 
 O CSS vem de `src/shared/styles/main.css` (entrada do Tailwind v4).
@@ -84,12 +84,14 @@ O Vite sobe o laboratório e disponibiliza a página do módulo pelo hub.
 ## 🧠 Conceitos praticados
 
 ### TypeScript e DOM
+
 - `const` com tipo inferido a partir do generics de `getById<HTMLButtonElement>`.
 - Tipos do DOM (`HTMLButtonElement`, `HTMLParagraphElement`).
 - Guarda de nulabilidade (`if (resultado && subtitulo && botao)`).
 - `addEventListener` e `textContent`.
 
 ### Desenvolvimento Front-End
+
 - Estrutura HTML5 com ids usados pelo script.
 - Estilização com Tailwind CSS.
 - Interatividade no clique do botão.

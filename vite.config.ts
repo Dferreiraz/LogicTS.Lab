@@ -1,8 +1,8 @@
-import { defineConfig } from 'vite'
-import type { Plugin } from 'vite'
-import type { IncomingMessage, ServerResponse } from 'node:http'
-import { resolve } from 'node:path'
-import tailwindcss from '@tailwindcss/vite'
+import { defineConfig } from 'vite';
+import type { Plugin } from 'vite';
+import type { IncomingMessage, ServerResponse } from 'node:http';
+import { resolve } from 'node:path';
+import tailwindcss from '@tailwindcss/vite';
 
 /**
  * Garante paridade com GitHub Pages/Vercel: URLs de diretório sem barra final
@@ -11,35 +11,40 @@ import tailwindcss from '@tailwindcss/vite'
  */
 function mpaTrailingSlash(): Plugin {
   const handler = (req: IncomingMessage, res: ServerResponse, next: () => void): void => {
-    const method = req.method ?? 'GET'
-    if (method !== 'GET' && method !== 'HEAD') return next()
+    const method = req.method ?? 'GET';
+    if (method !== 'GET' && method !== 'HEAD') return next();
 
-    const accept = req.headers.accept ?? ''
-    if (!accept.includes('text/html')) return next()
+    const accept = req.headers.accept ?? '';
+    if (!accept.includes('text/html')) return next();
 
-    const url = new URL(req.url ?? '/', 'http://localhost')
-    const { pathname, search } = url
+    const url = new URL(req.url ?? '/', 'http://localhost');
+    const { pathname, search } = url;
 
-    if (pathname.endsWith('/')) return next()
-    if (pathname.startsWith('/@') || pathname.startsWith('/__') || pathname.startsWith('/node_modules/')) return next()
+    if (pathname.endsWith('/')) return next();
+    if (
+      pathname.startsWith('/@') ||
+      pathname.startsWith('/__') ||
+      pathname.startsWith('/node_modules/')
+    )
+      return next();
 
-    const segmento = pathname.split('/').pop() ?? ''
-    if (segmento.includes('.')) return next()
+    const segmento = pathname.split('/').pop() ?? '';
+    if (segmento.includes('.')) return next();
 
-    res.statusCode = 301
-    res.setHeader('Location', `${pathname}/${search}`)
-    res.end()
-  }
+    res.statusCode = 301;
+    res.setHeader('Location', `${pathname}/${search}`);
+    res.end();
+  };
 
   return {
     name: 'mpa-trailing-slash',
     configureServer(server) {
-      server.middlewares.use(handler)
+      server.middlewares.use(handler);
     },
     configurePreviewServer(server) {
-      server.middlewares.use(handler)
+      server.middlewares.use(handler);
     },
-  }
+  };
 }
 
 export default defineConfig({
@@ -81,4 +86,4 @@ export default defineConfig({
       },
     },
   },
-})
+});

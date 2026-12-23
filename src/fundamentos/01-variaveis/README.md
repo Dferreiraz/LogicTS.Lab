@@ -55,9 +55,9 @@ Módulo sobre declaração de variáveis em TypeScript: quando deixar o tipo ser
 Usa `getById` de `src/shared/dom.ts`; `qs` e `createEl` não são utilizados.
 
 ```ts
-import { getById } from "../../shared/dom"
+import { getById } from '../../shared/dom';
 
-const inputNome = getById<HTMLInputElement>("input-nome")
+const inputNome = getById<HTMLInputElement>('input-nome');
 ```
 
 ## 🚀 Como executar o projeto
@@ -81,12 +81,14 @@ npm run dev
 ## 🧠 Conceitos praticados
 
 ### TypeScript e DOM
+
 - `let` com anotação explícita e `const` inferido.
 - Union literal como estado (`"pendente" | "concluido"`).
 - Tipagem de entradas (`HTMLInputElement`, `HTMLButtonElement`).
 - Guarda de existência dos elementos antes do evento.
 
 ### Desenvolvimento Front-End
+
 - Formulário simples de perfil.
 - Atualização dinâmica de texto no DOM.
 - Feedback ao usuário para dados inválidos.

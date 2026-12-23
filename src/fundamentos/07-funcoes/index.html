@@ -1,53 +1,75 @@
 <!doctype html>
 <html lang="pt-BR">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>07 - Funções | LogicTS.Lab</title>
     <link rel="stylesheet" href="../../shared/styles/main.css" />
     <link rel="icon" href="/img/funcoes.svg" type="image/svg+xml" />
-</head>
+  </head>
 
-<body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
-    <main class="max-w-lg w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl">
-        <a href="../../index.html"
-            class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition">
-            <span>&larr;</span> Menu Principal
-        </a>
+  <body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
+    <main
+      class="max-w-lg w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl"
+    >
+      <a
+        href="../../index.html"
+        class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition"
+      >
+        <span>&larr;</span> Menu Principal
+      </a>
 
-        <header class="text-center">
-            <h1 class="text-3xl font-bold text-pink-400">07 - Funções</h1>
-            <p class="text-gray-400 text-sm mt-1">Contratos tipados de entrada e saída no TypeScript</p>
-        </header>
+      <header class="text-center">
+        <h1 class="text-3xl font-bold text-pink-400">07 - Funções</h1>
+        <p class="text-gray-400 text-sm mt-1">Contratos tipados de entrada e saída no TypeScript</p>
+      </header>
 
-        <div class="space-y-4">
-            <div>
-                <label for="input-valor" class="block text-sm font-medium text-gray-300 mb-1">Valor Base (R$)</label>
-                <input id="input-valor" type="number" value="250" min="0" step="10"
-                    class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-pink-500" />
-            </div>
-
-            <div>
-                <label for="input-desconto" class="block text-sm font-medium text-gray-300 mb-1">Desconto (%) — vazio usa padrão de 10%</label>
-                <input id="input-desconto" type="number" placeholder="10" min="0" max="100"
-                    class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-pink-500" />
-            </div>
-
-            <button id="btn-calcular"
-                class="w-full bg-pink-600 hover:bg-pink-500 text-white font-semibold py-2.5 px-4 rounded-lg transition cursor-pointer">
-                Calcular Orçamento
-            </button>
+      <div class="space-y-4">
+        <div>
+          <label for="input-valor" class="block text-sm font-medium text-gray-300 mb-1"
+            >Valor Base (R$)</label
+          >
+          <input
+            id="input-valor"
+            type="number"
+            value="250"
+            min="0"
+            step="10"
+            class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-pink-500"
+          />
         </div>
 
-        <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 space-y-2 text-sm font-mono">
-            <p id="saida-bruto" class="text-gray-300">Valor Bruto: —</p>
-            <p id="saida-desconto" class="text-pink-300">Desconto Aplicado: —</p>
-            <p id="saida-final" class="text-lg font-bold text-pink-400 pt-1 border-t border-gray-800">Total Final: —</p>
+        <div>
+          <label for="input-desconto" class="block text-sm font-medium text-gray-300 mb-1"
+            >Desconto (%) — vazio usa padrão de 10%</label
+          >
+          <input
+            id="input-desconto"
+            type="number"
+            placeholder="10"
+            min="0"
+            max="100"
+            class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-pink-500"
+          />
         </div>
+
+        <button
+          id="btn-calcular"
+          class="w-full bg-pink-600 hover:bg-pink-500 text-white font-semibold py-2.5 px-4 rounded-lg transition cursor-pointer"
+        >
+          Calcular Orçamento
+        </button>
+      </div>
+
+      <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 space-y-2 text-sm font-mono">
+        <p id="saida-bruto" class="text-gray-300">Valor Bruto: —</p>
+        <p id="saida-desconto" class="text-pink-300">Desconto Aplicado: —</p>
+        <p id="saida-final" class="text-lg font-bold text-pink-400 pt-1 border-t border-gray-800">
+          Total Final: —
+        </p>
+      </div>
     </main>
 
     <script type="module" src="./funcoes.ts"></script>
-</body>
-
+  </body>
 </html>

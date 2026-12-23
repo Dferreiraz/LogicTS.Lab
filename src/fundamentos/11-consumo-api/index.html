@@ -1,44 +1,56 @@
 <!doctype html>
 <html lang="pt-BR">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>11 - Consumo de API | LogicTS.Lab</title>
     <link rel="stylesheet" href="../../shared/styles/main.css" />
     <link rel="icon" href="/img/consumo-api.svg" type="image/svg+xml" />
-</head>
+  </head>
 
-<body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
-    <main class="max-w-lg w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl">
-        <a href="../../index.html"
-            class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition">
-            <span>&larr;</span> Menu Principal
-        </a>
+  <body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
+    <main
+      class="max-w-lg w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl"
+    >
+      <a
+        href="../../index.html"
+        class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition"
+      >
+        <span>&larr;</span> Menu Principal
+      </a>
 
-        <header class="text-center">
-            <h1 class="text-3xl font-bold text-sky-400">11 - Consumo de API</h1>
-            <p class="text-gray-400 text-sm mt-1">Requisições <code class="text-sky-300">async/await</code> tipadas na <code class="text-sky-300">Open-Meteo API</code></p>
-        </header>
+      <header class="text-center">
+        <h1 class="text-3xl font-bold text-sky-400">11 - Consumo de API</h1>
+        <p class="text-gray-400 text-sm mt-1">
+          Requisições <code class="text-sky-300">async/await</code> tipadas na
+          <code class="text-sky-300">Open-Meteo API</code>
+        </p>
+      </header>
 
-        <form id="form-clima" class="flex gap-2">
-            <input id="input-cidade" type="text" placeholder="Ex: Suzano, São Paulo, Curitiba"
-                class="flex-1 bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-sky-500" />
-            <button id="btn-buscar" type="submit"
-                class="bg-sky-600 hover:bg-sky-500 disabled:opacity-50 text-white font-semibold px-4 py-2.5 rounded-lg transition cursor-pointer">
-                Buscar
-            </button>
-        </form>
+      <form id="form-clima" class="flex gap-2">
+        <input
+          id="input-cidade"
+          type="text"
+          placeholder="Ex: Suzano, São Paulo, Curitiba"
+          class="flex-1 bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-sky-500"
+        />
+        <button
+          id="btn-buscar"
+          type="submit"
+          class="bg-sky-600 hover:bg-sky-500 disabled:opacity-50 text-white font-semibold px-4 py-2.5 rounded-lg transition cursor-pointer"
+        >
+          Buscar
+        </button>
+      </form>
 
-        <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 space-y-2 text-sm font-mono">
-            <p id="saida-local" class="text-sky-300 font-bold">Local: Aguardando consulta...</p>
-            <p id="saida-condicao" class="text-gray-300">Condição: —</p>
-            <p id="saida-temperatura" class="text-gray-300">Temperatura: —</p>
-            <p id="saida-vento" class="text-gray-400">Vento: —</p>
-        </div>
+      <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 space-y-2 text-sm font-mono">
+        <p id="saida-local" class="text-sky-300 font-bold">Local: Aguardando consulta...</p>
+        <p id="saida-condicao" class="text-gray-300">Condição: —</p>
+        <p id="saida-temperatura" class="text-gray-300">Temperatura: —</p>
+        <p id="saida-vento" class="text-gray-400">Vento: —</p>
+      </div>
     </main>
 
     <script type="module" src="./consumo_api.ts"></script>
-</body>
-
+  </body>
 </html>

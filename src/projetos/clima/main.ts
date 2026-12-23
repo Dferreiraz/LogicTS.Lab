@@ -4,25 +4,25 @@ import { criarGraficoSVG } from './grafico';
 import type { Periodo } from './types';
 
 if (typeof document !== 'undefined') {
-    const containerGrafico = getById<HTMLDivElement>('containerGrafico');
-    const statsContainer = getById<HTMLDivElement>('statsContainer');
-    const btnSemana = getById<HTMLButtonElement>('btnSemana');
-    const btnMes = getById<HTMLButtonElement>('btnMes');
-    if (!containerGrafico || !statsContainer || !btnSemana || !btnMes) {
-        throw new Error('Elementos do clima não encontrados no DOM.');
-    }
+  const containerGrafico = getById<HTMLDivElement>('containerGrafico');
+  const statsContainer = getById<HTMLDivElement>('statsContainer');
+  const btnSemana = getById<HTMLButtonElement>('btnSemana');
+  const btnMes = getById<HTMLButtonElement>('btnMes');
+  if (!containerGrafico || !statsContainer || !btnSemana || !btnMes) {
+    throw new Error('Elementos do clima não encontrados no DOM.');
+  }
 
-    function atualizarDashboard(periodo: Periodo) {
-        const dados = gerarDadosMock(periodo);
-        const stats = calcularEstatisticas(dados);
-        const svg = criarGraficoSVG(dados, 600, 300);
+  function atualizarDashboard(periodo: Periodo) {
+    const dados = gerarDadosMock(periodo);
+    const stats = calcularEstatisticas(dados);
+    const svg = criarGraficoSVG(dados, 600, 300);
 
-        // Atualiza Gráfico
-        if (containerGrafico) containerGrafico.innerHTML = svg;
+    // Atualiza Gráfico
+    if (containerGrafico) containerGrafico.innerHTML = svg;
 
-        // Atualiza Cards de Estatística
-        if (statsContainer) {
-            statsContainer.innerHTML = `
+    // Atualiza Cards de Estatística
+    if (statsContainer) {
+      statsContainer.innerHTML = `
                 <div class="grid grid-cols-3 gap-4">
                     <div class="bg-gray-700/50 p-4 rounded-lg text-center">
                         <p class="text-xs text-gray-400 uppercase">Média</p>
@@ -38,12 +38,12 @@ if (typeof document !== 'undefined') {
                     </div>
                 </div>
             `;
-        }
     }
+  }
 
-    btnSemana.addEventListener('click', () => atualizarDashboard('semana'));
-    btnMes.addEventListener('click', () => atualizarDashboard('mes'));
+  btnSemana.addEventListener('click', () => atualizarDashboard('semana'));
+  btnMes.addEventListener('click', () => atualizarDashboard('mes'));
 
-    // Inicialização
-    atualizarDashboard('semana');
+  // Inicialização
+  atualizarDashboard('semana');
 }

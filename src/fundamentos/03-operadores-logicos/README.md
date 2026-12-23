@@ -54,9 +54,9 @@ Simula a liberação de acesso a um evento combinando quatro condições boolean
 Usa `getById` de `src/shared/dom.ts`; `qs` e `createEl` não são utilizados.
 
 ```ts
-import { getById } from "../../shared/dom"
+import { getById } from '../../shared/dom';
 
-const checkVip = getById<HTMLInputElement>("check-vip")
+const checkVip = getById<HTMLInputElement>('check-vip');
 ```
 
 ## 🚀 Como executar o projeto
@@ -80,11 +80,13 @@ npm run dev
 ## 🧠 Conceitos praticados
 
 ### TypeScript e DOM
+
 - Variáveis `boolean` explícitas.
 - Expressões lógicas com precedência clara.
 - Leitura de `.checked` de múltiplos inputs.
 
 ### Desenvolvimento Front-End
+
 - Formulário de permissões.
 - Feedback visual do resultado.
 - Composição de regras de negócio no cliente.

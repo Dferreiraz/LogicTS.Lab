@@ -57,9 +57,9 @@ Simula uma conta bancária com uma classe que implementa uma interface, protege 
 Usa `getById` de `src/shared/dom.ts`; `qs` e `createEl` não são utilizados.
 
 ```ts
-import { getById } from "../../shared/dom"
+import { getById } from '../../shared/dom';
 
-const inputValor = getById<HTMLInputElement>("input-valor")
+const inputValor = getById<HTMLInputElement>('input-valor');
 ```
 
 ## 🚀 Como executar o projeto
@@ -83,6 +83,7 @@ npm run dev
 ## 🧠 Conceitos praticados
 
 ### TypeScript e DOM
+
 - `class` com `implements`.
 - Modificadores `private` e `public readonly`.
 - Getter e métodos com retorno de objeto literal.
@@ -90,6 +91,7 @@ npm run dev
 - Tipagem de elementos do formulário.
 
 ### Desenvolvimento Front-End
+
 - Painel bancário interativo.
 - Feedback de sucesso/erro por cor.
 - Extrato limitado às últimas operações.

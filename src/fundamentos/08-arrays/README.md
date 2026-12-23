@@ -54,9 +54,9 @@ Lista de notas manipulável: adiciona, limpa e resume os dados com métodos func
 Usa `getById` de `src/shared/dom.ts`; `qs` e `createEl` não são utilizados.
 
 ```ts
-import { getById } from "../../shared/dom"
+import { getById } from '../../shared/dom';
 
-const btnAdicionar = getById<HTMLButtonElement>("btn-adicionar")
+const btnAdicionar = getById<HTMLButtonElement>('btn-adicionar');
 ```
 
 ## 🚀 Como executar o projeto
@@ -80,12 +80,14 @@ npm run dev
 ## 🧠 Conceitos praticados
 
 ### TypeScript e DOM
+
 - `number[]` mutável.
 - Tipagem do retorno de `filter`/`map`.
 - `reduce<number>` com valor inicial.
 - `notas[0]` como `number | undefined` sob `noUncheckedIndexedAccess`.
 
 ### Desenvolvimento Front-End
+
 - Entrada numérica validada (0–10).
 - Renderização de listas como texto.
 - Estado vazio tratado explicitamente.

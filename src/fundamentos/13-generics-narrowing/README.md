@@ -57,9 +57,9 @@ Validador que retorna resultados discriminados por `status` (`sucesso`/`erro`) e
 Usa `getById` de `src/shared/dom.ts`; `qs` e `createEl` não são utilizados.
 
 ```ts
-import { getById } from "../../shared/dom"
+import { getById } from '../../shared/dom';
 
-const formValidador = getById<HTMLFormElement>("form-validador")
+const formValidador = getById<HTMLFormElement>('form-validador');
 ```
 
 ## 🚀 Como executar o projeto
@@ -83,12 +83,14 @@ npm run dev
 ## 🧠 Conceitos praticados
 
 ### TypeScript e DOM
+
 - Generics em tipos, interfaces e funções.
 - Discriminated union com `status`.
 - Narrowing por comparação de literal.
 - Retorno tipado `Resultado<number | string>`.
 
 ### Desenvolvimento Front-End
+
 - Alternância entre modos numérico e textual.
 - Histórico exibido como texto.
 - Feedback de sucesso/erro com classes distintas.
