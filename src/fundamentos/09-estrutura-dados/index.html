@@ -1,65 +1,94 @@
 <!doctype html>
 <html lang="pt-BR">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>09 - Estrutura de Dados | LogicTS.Lab</title>
     <link rel="stylesheet" href="../../shared/styles/main.css" />
     <link rel="icon" href="/img/estrutura-dados.svg" type="image/svg+xml" />
-</head>
+  </head>
 
-<body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
-    <main class="max-w-lg w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl">
-        <a href="../../index.html"
-            class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition">
-            <span>&larr;</span> Menu Principal
-        </a>
+  <body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
+    <main
+      class="max-w-lg w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl"
+    >
+      <a
+        href="../../index.html"
+        class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition"
+      >
+        <span>&larr;</span> Menu Principal
+      </a>
 
-        <header class="text-center">
-            <h1 class="text-3xl font-bold text-emerald-400">09 - Estrutura de Dados</h1>
-            <p class="text-gray-400 text-sm mt-1">Contratos com <code class="text-emerald-300">interface</code>, <code class="text-emerald-300">readonly</code> e <code class="text-emerald-300">Omit&lt;T&gt;</code></p>
-        </header>
+      <header class="text-center">
+        <h1 class="text-3xl font-bold text-emerald-400">09 - Estrutura de Dados</h1>
+        <p class="text-gray-400 text-sm mt-1">
+          Contratos com <code class="text-emerald-300">interface</code>,
+          <code class="text-emerald-300">readonly</code> e
+          <code class="text-emerald-300">Omit&lt;T&gt;</code>
+        </p>
+      </header>
 
-        <div class="space-y-4">
-            <div>
-                <label for="input-nome" class="block text-sm font-medium text-gray-300 mb-1">Nome do Item</label>
-                <input id="input-nome" type="text" placeholder="Ex: Monitor 27"
-                    class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-emerald-500" />
-            </div>
-
-            <div class="grid grid-cols-2 gap-4">
-                <div>
-                    <label for="input-preco" class="block text-sm font-medium text-gray-300 mb-1">Preço (R$)</label>
-                    <input id="input-preco" type="number" min="0" step="10" placeholder="1200"
-                        class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-emerald-500" />
-                </div>
-
-                <div>
-                    <label for="select-categoria" class="block text-sm font-medium text-gray-300 mb-1">Categoria</label>
-                    <select id="select-categoria"
-                        class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-emerald-500">
-                        <option value="Hardware">Hardware</option>
-                        <option value="Periférico">Periférico</option>
-                        <option value="Software">Software</option>
-                    </select>
-                </div>
-            </div>
-
-            <button id="btn-cadastrar"
-                class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-2.5 px-4 rounded-lg transition cursor-pointer">
-                Cadastrar Item
-            </button>
+      <div class="space-y-4">
+        <div>
+          <label for="input-nome" class="block text-sm font-medium text-gray-300 mb-1"
+            >Nome do Item</label
+          >
+          <input
+            id="input-nome"
+            type="text"
+            placeholder="Ex: Monitor 27"
+            class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-emerald-500"
+          />
         </div>
 
-        <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 space-y-2 text-sm font-mono">
-            <pre id="saida-catalogo" class="text-gray-300 whitespace-pre-wrap">#1 [Hardware] Teclado Mecânico — R$ 350,00
+        <div class="grid grid-cols-2 gap-4">
+          <div>
+            <label for="input-preco" class="block text-sm font-medium text-gray-300 mb-1"
+              >Preço (R$)</label
+            >
+            <input
+              id="input-preco"
+              type="number"
+              min="0"
+              step="10"
+              placeholder="1200"
+              class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-emerald-500"
+            />
+          </div>
+
+          <div>
+            <label for="select-categoria" class="block text-sm font-medium text-gray-300 mb-1"
+              >Categoria</label
+            >
+            <select
+              id="select-categoria"
+              class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-emerald-500"
+            >
+              <option value="Hardware">Hardware</option>
+              <option value="Periférico">Periférico</option>
+              <option value="Software">Software</option>
+            </select>
+          </div>
+        </div>
+
+        <button
+          id="btn-cadastrar"
+          class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-2.5 px-4 rounded-lg transition cursor-pointer"
+        >
+          Cadastrar Item
+        </button>
+      </div>
+
+      <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 space-y-2 text-sm font-mono">
+        <pre id="saida-catalogo" class="text-gray-300 whitespace-pre-wrap">
+#1 [Hardware] Teclado Mecânico — R$ 350,00
 #2 [Periférico] Mouse Sem Fio — R$ 180,00</pre>
-            <p id="saida-resumo" class="text-emerald-400 font-bold pt-2 border-t border-gray-800">Total em Catálogo: R$ 530,00 (2 itens)</p>
-        </div>
+        <p id="saida-resumo" class="text-emerald-400 font-bold pt-2 border-t border-gray-800">
+          Total em Catálogo: R$ 530,00 (2 itens)
+        </p>
+      </div>
     </main>
 
     <script type="module" src="./estrutura_dados.ts"></script>
-</body>
-
+  </body>
 </html>

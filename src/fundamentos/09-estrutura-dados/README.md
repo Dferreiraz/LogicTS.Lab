@@ -55,9 +55,9 @@ Catálogo de produtos em memória que demonstra como modelar uma entidade com `i
 Usa `getById` de `src/shared/dom.ts`; `qs` e `createEl` não são utilizados.
 
 ```ts
-import { getById } from "../../shared/dom"
+import { getById } from '../../shared/dom';
 
-const btnCadastrar = getById<HTMLButtonElement>("btn-cadastrar")
+const btnCadastrar = getById<HTMLButtonElement>('btn-cadastrar');
 ```
 
 ## 🚀 Como executar o projeto
@@ -81,6 +81,7 @@ npm run dev
 ## 🧠 Conceitos praticados
 
 ### TypeScript e DOM
+
 - `interface Produto` com `readonly id`.
 - `type Categoria = "Hardware" | "Periférico" | "Software"`.
 - Utility Type `Omit`.
@@ -88,6 +89,7 @@ npm run dev
 - `catalogo[catalogo.length - 1]` tipado como `Produto | undefined`.
 
 ### Desenvolvimento Front-End
+
 - Formulário de cadastro com validação.
 - Renderização de catálogo textual.
 - Resumo agregado de itens e valor total.

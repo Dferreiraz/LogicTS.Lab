@@ -1,53 +1,71 @@
 <!doctype html>
 <html lang="pt-BR">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>08 - Arrays | LogicTS.Lab</title>
     <link rel="stylesheet" href="../../shared/styles/main.css" />
     <link rel="icon" href="/img/arrays.svg" type="image/svg+xml" />
-</head>
+  </head>
 
-<body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
-    <main class="max-w-lg w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl">
-        <a href="../../index.html"
-            class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition">
-            <span>&larr;</span> Menu Principal
-        </a>
+  <body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
+    <main
+      class="max-w-lg w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl"
+    >
+      <a
+        href="../../index.html"
+        class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition"
+      >
+        <span>&larr;</span> Menu Principal
+      </a>
 
-        <header class="text-center">
-            <h1 class="text-3xl font-bold text-violet-400">08 - Arrays</h1>
-            <p class="text-gray-400 text-sm mt-1">Manipulação tipada com <code class="text-violet-300">filter</code>, <code class="text-violet-300">map</code> e <code class="text-violet-300">reduce</code></p>
-        </header>
+      <header class="text-center">
+        <h1 class="text-3xl font-bold text-violet-400">08 - Arrays</h1>
+        <p class="text-gray-400 text-sm mt-1">
+          Manipulação tipada com <code class="text-violet-300">filter</code>,
+          <code class="text-violet-300">map</code> e <code class="text-violet-300">reduce</code>
+        </p>
+      </header>
 
-        <div class="space-y-4">
-            <div>
-                <label for="input-nota" class="block text-sm font-medium text-gray-300 mb-1">Adicionar Nota (0 a 10)</label>
-                <div class="flex gap-2">
-                    <input id="input-nota" type="number" min="0" max="10" step="0.5" placeholder="Ex: 8.5"
-                        class="flex-1 bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-violet-500" />
-                    <button id="btn-adicionar"
-                        class="bg-violet-600 hover:bg-violet-500 text-white font-semibold px-4 py-2.5 rounded-lg transition cursor-pointer">
-                        Adicionar
-                    </button>
-                    <button id="btn-limpar"
-                        class="bg-gray-700 hover:bg-gray-600 text-gray-200 font-semibold px-3 py-2.5 rounded-lg transition cursor-pointer">
-                        Limpar
-                    </button>
-                </div>
-            </div>
+      <div class="space-y-4">
+        <div>
+          <label for="input-nota" class="block text-sm font-medium text-gray-300 mb-1"
+            >Adicionar Nota (0 a 10)</label
+          >
+          <div class="flex gap-2">
+            <input
+              id="input-nota"
+              type="number"
+              min="0"
+              max="10"
+              step="0.5"
+              placeholder="Ex: 8.5"
+              class="flex-1 bg-gray-900 border border-gray-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-violet-500"
+            />
+            <button
+              id="btn-adicionar"
+              class="bg-violet-600 hover:bg-violet-500 text-white font-semibold px-4 py-2.5 rounded-lg transition cursor-pointer"
+            >
+              Adicionar
+            </button>
+            <button
+              id="btn-limpar"
+              class="bg-gray-700 hover:bg-gray-600 text-gray-200 font-semibold px-3 py-2.5 rounded-lg transition cursor-pointer"
+            >
+              Limpar
+            </button>
+          </div>
         </div>
+      </div>
 
-        <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 space-y-2 text-sm font-mono">
-            <p id="saida-lista" class="text-gray-300">Notas: [ 6.5, 8, 9.5, 5 ]</p>
-            <p id="saida-aprovadas" class="text-violet-300">Aprovadas (&ge; 7): [ 8, 9.5 ]</p>
-            <p id="saida-media" class="text-gray-300">Média Geral: 7.38</p>
-            <p id="saida-primeira" class="text-gray-400">Primeira Nota (índice 0): 6.5</p>
-        </div>
+      <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 space-y-2 text-sm font-mono">
+        <p id="saida-lista" class="text-gray-300">Notas: [ 6.5, 8, 9.5, 5 ]</p>
+        <p id="saida-aprovadas" class="text-violet-300">Aprovadas (&ge; 7): [ 8, 9.5 ]</p>
+        <p id="saida-media" class="text-gray-300">Média Geral: 7.38</p>
+        <p id="saida-primeira" class="text-gray-400">Primeira Nota (índice 0): 6.5</p>
+      </div>
     </main>
 
     <script type="module" src="./arrays.ts"></script>
-</body>
-
+  </body>
 </html>

@@ -1,87 +1,121 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>LogicTS.Lab - Gerenciador de Pedidos</title>
     <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="icon" href="/img/pedidos.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="../../shared/styles/main.css" />
-</head>
+  </head>
 
-<body class="bg-gray-900 text-white min-h-screen p-4 sm:p-6 font-sans">
-
+  <body class="bg-gray-900 text-white min-h-screen p-4 sm:p-6 font-sans">
     <div class="max-w-6xl mx-auto">
-        <a href="../../index.html"
-            class="inline-flex items-center gap-2 text-gray-400 hover:text-white transition mb-6 group">
-            <i data-lucide="arrow-left" class="w-5 h-5 group-hover:-translate-x-1 transition-transform"></i>
-            <span class="text-sm font-medium">Menu Principal</span>
-        </a>
+      <a
+        href="../../index.html"
+        class="inline-flex items-center gap-2 text-gray-400 hover:text-white transition mb-6 group"
+      >
+        <i
+          data-lucide="arrow-left"
+          class="w-5 h-5 group-hover:-translate-x-1 transition-transform"
+        ></i>
+        <span class="text-sm font-medium">Menu Principal</span>
+      </a>
 
-        <header class="mb-6">
-            <h1 class="text-3xl font-bold text-indigo-400 flex items-center gap-3">
-                <i data-lucide="package" class="w-8 h-8"></i>
-                Gerenciador de Pedidos
-            </h1>
-            <p class="text-gray-400 mt-1">Máquina de estados com Discriminated Unions, Type Guards e persistência local.</p>
-        </header>
+      <header class="mb-6">
+        <h1 class="text-3xl font-bold text-indigo-400 flex items-center gap-3">
+          <i data-lucide="package" class="w-8 h-8"></i>
+          Gerenciador de Pedidos
+        </h1>
+        <p class="text-gray-400 mt-1">
+          Máquina de estados com Discriminated Unions, Type Guards e persistência local.
+        </p>
+      </header>
 
-        <div id="feedback" role="status" aria-live="polite" class="mb-4 min-h-6 text-sm font-medium"></div>
+      <div
+        id="feedback"
+        role="status"
+        aria-live="polite"
+        class="mb-4 min-h-6 text-sm font-medium"
+      ></div>
 
-        <section id="contadores" aria-label="Contadores por status"
-            class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mb-6"></section>
+      <section
+        id="contadores"
+        aria-label="Contadores por status"
+        class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mb-6"
+      ></section>
 
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            <div class="lg:col-span-2 space-y-6">
-                <section class="bg-gray-800 border border-gray-700 rounded-xl p-5">
-                    <h2 class="text-lg font-semibold mb-4 flex items-center gap-2">
-                        <i data-lucide="plus-circle" class="w-5 h-5 text-indigo-400"></i>
-                        Novo pedido
-                    </h2>
-                    <form id="form-pedido" class="grid grid-cols-1 sm:grid-cols-[1fr_160px_auto] gap-3" novalidate>
-                        <label class="sr-only" for="input-cliente">Nome do cliente</label>
-                        <input id="input-cliente" type="text" placeholder="Nome do cliente" autocomplete="off"
-                            class="bg-gray-900 border border-gray-700 rounded-lg px-3 py-2 focus:outline-none focus:border-indigo-500" />
-                        <label class="sr-only" for="input-valor">Valor do pedido</label>
-                        <input id="input-valor" type="number" min="0" step="0.01" placeholder="Valor (R$)"
-                            class="bg-gray-900 border border-gray-700 rounded-lg px-3 py-2 focus:outline-none focus:border-indigo-500" />
-                        <button type="submit"
-                            class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-4 py-2 rounded-lg transition min-h-10">
-                            Criar pedido
-                        </button>
-                    </form>
-                </section>
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div class="lg:col-span-2 space-y-6">
+          <section class="bg-gray-800 border border-gray-700 rounded-xl p-5">
+            <h2 class="text-lg font-semibold mb-4 flex items-center gap-2">
+              <i data-lucide="plus-circle" class="w-5 h-5 text-indigo-400"></i>
+              Novo pedido
+            </h2>
+            <form
+              id="form-pedido"
+              class="grid grid-cols-1 sm:grid-cols-[1fr_160px_auto] gap-3"
+              novalidate
+            >
+              <label class="sr-only" for="input-cliente">Nome do cliente</label>
+              <input
+                id="input-cliente"
+                type="text"
+                placeholder="Nome do cliente"
+                autocomplete="off"
+                class="bg-gray-900 border border-gray-700 rounded-lg px-3 py-2 focus:outline-none focus:border-indigo-500"
+              />
+              <label class="sr-only" for="input-valor">Valor do pedido</label>
+              <input
+                id="input-valor"
+                type="number"
+                min="0"
+                step="0.01"
+                placeholder="Valor (R$)"
+                class="bg-gray-900 border border-gray-700 rounded-lg px-3 py-2 focus:outline-none focus:border-indigo-500"
+              />
+              <button
+                type="submit"
+                class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-4 py-2 rounded-lg transition min-h-10"
+              >
+                Criar pedido
+              </button>
+            </form>
+          </section>
 
-                <section aria-label="Lista de pedidos">
-                    <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
-                        <h2 class="text-lg font-semibold">Pedidos</h2>
-                        <label class="text-sm text-gray-400 flex items-center gap-2">
-                            Filtrar
-                            <select id="filtro-status"
-                                class="bg-gray-800 border border-gray-700 rounded-lg px-2 py-1.5 text-white focus:outline-none focus:border-indigo-500">
-                                <option value="todos">Todos</option>
-                                <option value="criado">Criado</option>
-                                <option value="pago">Pago</option>
-                                <option value="enviado">Enviado</option>
-                                <option value="entregue">Entregue</option>
-                                <option value="cancelado">Cancelado</option>
-                            </select>
-                        </label>
-                    </div>
-                    <div id="lista-pedidos" class="space-y-3"></div>
-                </section>
+          <section aria-label="Lista de pedidos">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+              <h2 class="text-lg font-semibold">Pedidos</h2>
+              <label class="text-sm text-gray-400 flex items-center gap-2">
+                Filtrar
+                <select
+                  id="filtro-status"
+                  class="bg-gray-800 border border-gray-700 rounded-lg px-2 py-1.5 text-white focus:outline-none focus:border-indigo-500"
+                >
+                  <option value="todos">Todos</option>
+                  <option value="criado">Criado</option>
+                  <option value="pago">Pago</option>
+                  <option value="enviado">Enviado</option>
+                  <option value="entregue">Entregue</option>
+                  <option value="cancelado">Cancelado</option>
+                </select>
+              </label>
             </div>
-
-            <aside id="painel-historico" aria-label="Histórico de transições"
-                class="bg-gray-800 border border-gray-700 rounded-xl p-5 h-fit lg:sticky lg:top-6"></aside>
+            <div id="lista-pedidos" class="space-y-3"></div>
+          </section>
         </div>
+
+        <aside
+          id="painel-historico"
+          aria-label="Histórico de transições"
+          class="bg-gray-800 border border-gray-700 rounded-xl p-5 h-fit lg:sticky lg:top-6"
+        ></aside>
+      </div>
     </div>
 
     <script type="module" src="./pedidos.ts"></script>
     <script>
-        lucide.createIcons();
+      lucide.createIcons();
     </script>
-</body>
-
+  </body>
 </html>

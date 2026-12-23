@@ -55,9 +55,9 @@ Lista de tarefas que cria elementos do zero, usa `dataset` para identificar aç�
 Usa `getById` de `src/shared/dom.ts`; `qs` e `createEl` não são utilizados neste módulo.
 
 ```ts
-import { getById } from "../../shared/dom"
+import { getById } from '../../shared/dom';
 
-const listaTarefas = getById<HTMLUListElement>("lista-tarefas")
+const listaTarefas = getById<HTMLUListElement>('lista-tarefas');
 ```
 
 ## 🚀 Como executar o projeto
@@ -81,12 +81,14 @@ npm run dev
 ## 🧠 Conceitos praticados
 
 ### TypeScript e DOM
+
 - Tipagem de `HTMLFormElement`, `HTMLUListElement`, `HTMLLIElement`.
 - `event.target` como `EventTarget | null` e narrowing com `instanceof HTMLButtonElement`.
 - `dataset.acao` tipado como `string | undefined`.
 - Eventos `SubmitEvent` e `MouseEvent`.
 
 ### Desenvolvimento Front-End
+
 - Construção dinâmica de nós.
 - Delegação de eventos.
 - `classList.toggle` e `remove`.

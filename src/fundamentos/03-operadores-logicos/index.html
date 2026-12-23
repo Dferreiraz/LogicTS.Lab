@@ -1,60 +1,74 @@
 <!doctype html>
 <html lang="pt-BR">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>03 - Operadores Lógicos | LogicTS.Lab</title>
     <link rel="stylesheet" href="../../shared/styles/main.css" />
     <link rel="icon" href="/img/operadores-logicos.svg" type="image/svg+xml" />
-</head>
+  </head>
 
-<body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
-    <main class="max-w-xl w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl">
-        <a href="../../index.html"
-            class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition">
-            <span>&larr;</span> Menu Principal
-        </a>
+  <body class="min-h-screen bg-gray-900 text-white flex items-center justify-center p-6">
+    <main
+      class="max-w-xl w-full bg-gray-800 border border-gray-700 rounded-xl p-8 space-y-6 shadow-xl"
+    >
+      <a
+        href="../../index.html"
+        class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition"
+      >
+        <span>&larr;</span> Menu Principal
+      </a>
 
-        <header class="text-center">
-            <h1 class="text-3xl font-bold text-purple-400">03 - Operadores Lógicos</h1>
-            <p class="text-gray-400 text-sm mt-1">Simulador de Acesso: AND (&&), OR (||) e NOT (!)</p>
-        </header>
+      <header class="text-center">
+        <h1 class="text-3xl font-bold text-purple-400">03 - Operadores Lógicos</h1>
+        <p class="text-gray-400 text-sm mt-1">Simulador de Acesso: AND (&&), OR (||) e NOT (!)</p>
+      </header>
 
-        <div class="space-y-3">
-            <label class="flex items-center gap-3 bg-gray-900 border border-gray-700 rounded-lg p-3 cursor-pointer">
-                <input id="check-idade" type="checkbox" class="w-5 h-5 accent-purple-500" />
-                <span class="text-sm text-gray-300">Maior de 18 anos</span>
-            </label>
+      <div class="space-y-3">
+        <label
+          class="flex items-center gap-3 bg-gray-900 border border-gray-700 rounded-lg p-3 cursor-pointer"
+        >
+          <input id="check-idade" type="checkbox" class="w-5 h-5 accent-purple-500" />
+          <span class="text-sm text-gray-300">Maior de 18 anos</span>
+        </label>
 
-            <label class="flex items-center gap-3 bg-gray-900 border border-gray-700 rounded-lg p-3 cursor-pointer">
-                <input id="check-ingresso" type="checkbox" class="w-5 h-5 accent-purple-500" />
-                <span class="text-sm text-gray-300">Possui ingresso</span>
-            </label>
+        <label
+          class="flex items-center gap-3 bg-gray-900 border border-gray-700 rounded-lg p-3 cursor-pointer"
+        >
+          <input id="check-ingresso" type="checkbox" class="w-5 h-5 accent-purple-500" />
+          <span class="text-sm text-gray-300">Possui ingresso</span>
+        </label>
 
-            <label class="flex items-center gap-3 bg-gray-900 border border-gray-700 rounded-lg p-3 cursor-pointer">
-                <input id="check-vip" type="checkbox" class="w-5 h-5 accent-purple-500" />
-                <span class="text-sm text-gray-300">Está na lista VIP</span>
-            </label>
+        <label
+          class="flex items-center gap-3 bg-gray-900 border border-gray-700 rounded-lg p-3 cursor-pointer"
+        >
+          <input id="check-vip" type="checkbox" class="w-5 h-5 accent-purple-500" />
+          <span class="text-sm text-gray-300">Está na lista VIP</span>
+        </label>
 
-            <label class="flex items-center gap-3 bg-gray-900 border border-gray-700 rounded-lg p-3 cursor-pointer">
-                <input id="check-bloqueado" type="checkbox" class="w-5 h-5 accent-red-500" />
-                <span class="text-sm text-gray-300">Cadastro bloqueado</span>
-            </label>
+        <label
+          class="flex items-center gap-3 bg-gray-900 border border-gray-700 rounded-lg p-3 cursor-pointer"
+        >
+          <input id="check-bloqueado" type="checkbox" class="w-5 h-5 accent-red-500" />
+          <span class="text-sm text-gray-300">Cadastro bloqueado</span>
+        </label>
 
-            <button id="btn-verificar"
-                class="w-full py-3 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-lg transition cursor-pointer mt-2">
-                Verificar Acesso
-            </button>
-        </div>
+        <button
+          id="btn-verificar"
+          class="w-full py-3 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-lg transition cursor-pointer mt-2"
+        >
+          Verificar Acesso
+        </button>
+      </div>
 
-        <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 space-y-2 min-h-24">
-            <p id="saida-acesso" class="text-base font-semibold text-white">Marque as opções e clique em verificar...</p>
-            <p id="saida-detalhes" class="text-xs font-mono text-purple-400"></p>
-        </div>
+      <div class="bg-gray-900/70 border border-gray-700 rounded-lg p-4 space-y-2 min-h-24">
+        <p id="saida-acesso" class="text-base font-semibold text-white">
+          Marque as opções e clique em verificar...
+        </p>
+        <p id="saida-detalhes" class="text-xs font-mono text-purple-400"></p>
+      </div>
     </main>
 
     <script type="module" src="./operadores_logicos.ts"></script>
-</body>
-
+  </body>
 </html>

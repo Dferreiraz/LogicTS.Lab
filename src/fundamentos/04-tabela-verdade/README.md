@@ -55,9 +55,9 @@ Monta a tabela verdade de um operador lógico escolhido pelo usuário e destaca 
 Usa `getById` de `src/shared/dom.ts`; `qs` e `createEl` não são utilizados.
 
 ```ts
-import { getById } from "../../shared/dom"
+import { getById } from '../../shared/dom';
 
-const selectOperador = getById<HTMLSelectElement>("select-operador")
+const selectOperador = getById<HTMLSelectElement>('select-operador');
 ```
 
 ## 🚀 Como executar o projeto
@@ -81,12 +81,14 @@ npm run dev
 ## 🧠 Conceitos praticados
 
 ### TypeScript e DOM
+
 - `type Operador = "AND" | "OR"`.
 - Função `avaliar(a, b, op)` com retorno `boolean`.
 - Casting controlado `as Operador`.
 - Tipagem de `HTMLTableRowElement` e `HTMLTableCellElement`.
 
 ### Desenvolvimento Front-End
+
 - Tabela HTML semântica.
 - Atualização reativa a eventos `change`.
 - Feedback visual por cor.

@@ -54,9 +54,9 @@ Módulo que trabalha com os três tipos primitivos mais comuns no front-end, obs
 Usa `getById` de `src/shared/dom.ts`; `qs` e `createEl` não são utilizados.
 
 ```ts
-import { getById } from "../../shared/dom"
+import { getById } from '../../shared/dom';
 
-const inputEstoque = getById<HTMLInputElement>("input-estoque")
+const inputEstoque = getById<HTMLInputElement>('input-estoque');
 ```
 
 ## 🚀 Como executar o projeto
@@ -80,12 +80,14 @@ npm run dev
 ## 🧠 Conceitos praticados
 
 ### TypeScript e DOM
+
 - Anotações `string`, `number`, `boolean`.
 - Conversão com `Number()` e leitura de `.checked`.
 - `typeof` para inspeção em runtime.
 - Tipagem de inputs e parágrafos de saída.
 
 ### Desenvolvimento Front-End
+
 - Formulário com input textual, numérico e checkbox.
 - Renderização condicional de disponibilidade.
 - Formatação de valores monetários.

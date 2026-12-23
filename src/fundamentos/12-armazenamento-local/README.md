@@ -56,9 +56,9 @@ Painel de preferências que persiste dados no navegador e sobrevive ao recarrega
 Usa `getById` de `src/shared/dom.ts`; `qs` e `createEl` não são utilizados.
 
 ```ts
-import { getById } from "../../shared/dom"
+import { getById } from '../../shared/dom';
 
-const formPreferencias = getById<HTMLFormElement>("form-preferencias")
+const formPreferencias = getById<HTMLFormElement>('form-preferencias');
 ```
 
 ## 🚀 Como executar o projeto
@@ -82,12 +82,14 @@ npm run dev
 ## 🧠 Conceitos praticados
 
 ### TypeScript e DOM
+
 - Funções genéricas com parâmetro de tipo `<T>`.
 - `JSON.parse` cercado por `try/catch`.
 - `string | null` do `localStorage.getItem`.
 - Union literal para valores restritos.
 
 ### Desenvolvimento Front-End
+
 - Persistência entre sessões.
 - Sincronização formulário ↔ storage.
 - Visualização do JSON salvo e botão de reset.

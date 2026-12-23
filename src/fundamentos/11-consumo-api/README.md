@@ -56,9 +56,9 @@ Consulta o clima atual de uma cidade em duas etapas encadeadas: geocodificação
 Usa `getById` de `src/shared/dom.ts`; `qs` e `createEl` não são utilizados.
 
 ```ts
-import { getById } from "../../shared/dom"
+import { getById } from '../../shared/dom';
 
-const inputCidade = getById<HTMLInputElement>("input-cidade")
+const inputCidade = getById<HTMLInputElement>('input-cidade');
 ```
 
 ## 🚀 Como executar o projeto
@@ -84,6 +84,7 @@ A página precisa de conexão com a internet para consultar a API.
 ## 🧠 Conceitos praticados
 
 ### TypeScript e DOM
+
 - Função `async (cidade): Promise<ClimaAtual>`.
 - `interface` para o formato do JSON.
 - Propriedade opcional (`admin1?`) e array possivelmente vazio (`results?.[0]`).
@@ -91,6 +92,7 @@ A página precisa de conexão com a internet para consultar a API.
 - `encodeURIComponent` na montagem da URL.
 
 ### Desenvolvimento Front-End
+
 - Estados de carregamento e erro na UI.
 - Atualização de múltiplos campos de saída.
 - Consumo de API REST real.
